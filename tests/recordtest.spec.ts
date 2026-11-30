@@ -12,12 +12,9 @@ test('test', async ({ page }) => {
 
 test('test choix site jocelyndissok sur google', async ({ page }) => {
 // Se positionner sur la page d'accueil de google
-await page.goto('google.com');
+await page.goto('https://opensearch.org');
 
-// ARRANGE: Création des variables qui vont bien
-
-
-// ACT: Effectuer les actions qui vont bien
+// ARRANGE & ACT: Création des variables qui vont bien et actions
 
 // ASSERT: Vérifier les résultats obtenus vS attendus
 });
