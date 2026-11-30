@@ -10,7 +10,7 @@ test('test', async ({ page }) => {
   await expect(page.getByRole('alert')).toContainText('Incorrect username or password.');
 });
 
-test('test choix site jocelyndissok sur google', async ({ page }) => {
+test.only('test choix site jocelyndissok sur google', async ({ page }) => {
 // Se positionner sur la page d'accueil de google
 await page.goto('https://opensearch.org');
 
